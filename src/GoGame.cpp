@@ -20,9 +20,7 @@ std::vector<Move> GoGame::getLegalMoves() const {
 } 
 
 bool GoGame::playMove(const Move& move) {
-    if (!isLegalMove(move)) {
-        return false;
-    }
+    if (!isLegalMove(move)) {return false;}
 
     if (move.isPass) {
         ++consecutivePasses;

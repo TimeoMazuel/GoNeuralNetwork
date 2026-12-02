@@ -1,5 +1,27 @@
 #include "GoGame.h"
 
+std::vector<int> GoGame::getNeighbors(int index) const {
+    std::vector<int> neighbors;
+    int row = index / boardSize;
+    int col = index % boardSize;
+
+    if (row > 0) {
+        neighbors.push_back(index - boardSize);
+    }
+    if (row < boardSize - 1) {
+        neighbors.push_back(index + boardSize);
+    }
+    if (col > 0) {
+        neighbors.push_back(index - 1);
+    }
+    if (col < boardSize - 1) {
+        neighbors.push_back(index + 1);
+    }
+
+    return neighbors;
+}
+
+
 std::vector<Move> GoGame::getLegalMoves() const {
     std::vector<Move> moves;
 
@@ -19,7 +41,33 @@ std::vector<Move> GoGame::getLegalMoves() const {
 
     moves.push_back(Move{-1, -1, true});
     return moves;
-} 
+}
+
+std::vector<int> GoGame::findGroup(int start) const {
+    std::vector<int> group;
+    Stone color = board[start];
+
+    if (color == Stone::EMPTY) {
+        return group;
+    }
+
+    std::vector<bool> visited(board.size(), false);
+    group.push_back(start);
+    visited[start] = true;
+
+    for (std::size_t i = 0; i < group.size(); ++i) {
+        int current = group[i];
+
+        for (int neighbor : getNeighbors(current)) {
+            if (!visited[neighbor] && board[neighbor] == color) {
+                visited[neighbor] = true;
+                group.push_back(neighbor);
+            }
+        }
+    }
+
+    return group;
+}
 
 bool GoGame::playMove(const Move& move) {
     if (!isLegalMove(move)) {

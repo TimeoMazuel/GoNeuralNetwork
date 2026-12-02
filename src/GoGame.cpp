@@ -90,6 +90,10 @@ bool GoGame::playMove(const Move& move) {
     return true;
 }
 
+bool GoGame::passEndsGame() const {
+    return consecutivePasses >= 1;
+}
+
 double GoGame::getScore(Stone player) const {
     if (player == Stone::EMPTY) {
         throw std::invalid_argument("Choose BLACK or WHITE to get a score");

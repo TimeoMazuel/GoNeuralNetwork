@@ -79,9 +79,11 @@ public:
      */
     std::vector<int> getBoardState() const override;
     /**
-     * @brief Returns a string representation of the board for debugging.
-     * @return String representation of the board.
+     * @brief Returns whether a pass move would end the game.
+     * @return True if ends the game, false otherwise.
      */
+    bool passEndsGame() const;
+
 };
 
-#endif 
+#endif

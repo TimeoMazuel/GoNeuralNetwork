@@ -3,9 +3,7 @@
 std::vector<Move> GoGame::getLegalMoves() const {
     std::vector<Move> moves;
 
-    if (isGameOver()) {
-        return moves;
-    }
+    if (isGameOver()) {return moves;}
 
     for (int row = 0; row < boardSize; ++row) {
         for (int col = 0; col < boardSize; ++col) {

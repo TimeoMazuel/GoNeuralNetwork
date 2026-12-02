@@ -47,9 +47,7 @@ double GoGame::getScore(Stone player) const {
     std::vector<bool> visited(board.size(), false);
 
     for (int index = 0; index < boardSize * boardSize; ++index) {
-        if (board[index] == player) {
-            ++score;
-        }
+        if (board[index] == player) {++score;}
 
         if (board[index] != Stone::EMPTY || visited[index]) {
             continue;

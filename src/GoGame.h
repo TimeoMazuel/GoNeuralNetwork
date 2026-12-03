@@ -123,7 +123,7 @@ private:
     }
 
 public:
-    bool passEndsGame() {return consecutivePasses == 1;}
+    bool passEndsGame() const {return consecutivePasses == 1;}
 
     explicit GoGame(int size, double komiPoints = 2.5)
         : boardSize(size), komi(komiPoints), currentPlayer(Stone::BLACK) {

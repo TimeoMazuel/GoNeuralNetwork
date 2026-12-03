@@ -3,9 +3,7 @@
 std::vector<Move> GoGame::getLegalMoves() const {
     std::vector<Move> moves;
 
-    if (isGameOver()) {
-        return moves;
-    }
+    if (isGameOver()) {return moves;}
 
     for (int row = 0; row < boardSize; ++row) {
         for (int col = 0; col < boardSize; ++col) {
@@ -22,9 +20,7 @@ std::vector<Move> GoGame::getLegalMoves() const {
 } 
 
 bool GoGame::playMove(const Move& move) {
-    if (!isLegalMove(move)) {
-        return false;
-    }
+    if (!isLegalMove(move)) {return false;}
 
     if (move.isPass) {
         ++consecutivePasses;
@@ -51,13 +47,9 @@ double GoGame::getScore(Stone player) const {
     std::vector<bool> visited(board.size(), false);
 
     for (int index = 0; index < boardSize * boardSize; ++index) {
-        if (board[index] == player) {
-            ++score;
-        }
+        if (board[index] == player) {++score;}
 
-        if (board[index] != Stone::EMPTY || visited[index]) {
-            continue;
-        }
+        if (board[index] != Stone::EMPTY || visited[index]) {continue;}
 
         std::vector<int> region{index};
         visited[index] = true;

@@ -1,0 +1,39 @@
+Running main() from /home/timeo/cs300-workspace/final-project/build/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 9 tests from 5 test suites.
+[----------] Global test environment set-up.
+[----------] 2 tests from Factory
+[ RUN      ] Factory.TestPredefinedData
+[       OK ] Factory.TestPredefinedData (0 ms)
+[ RUN      ] Factory.CreateRandomNetworkTest
+[       OK ] Factory.CreateRandomNetworkTest (0 ms)
+[----------] 2 tests from Factory (0 ms total)
+
+[----------] 1 test from NeuralNetworkSize
+[ RUN      ] NeuralNetworkSize.PredefinedDataSize
+[       OK ] NeuralNetworkSize.PredefinedDataSize (0 ms)
+[----------] 1 test from NeuralNetworkSize (0 ms total)
+
+[----------] 3 tests from NeuralNetworkOutput
+[ RUN      ] NeuralNetworkOutput.InvalidInputTest
+[       OK ] NeuralNetworkOutput.InvalidInputTest (0 ms)
+[ RUN      ] NeuralNetworkOutput.TwoNodeTest
+[       OK ] NeuralNetworkOutput.TwoNodeTest (0 ms)
+[ RUN      ] NeuralNetworkOutput.ThreeNodeTest
+[       OK ] NeuralNetworkOutput.ThreeNodeTest (0 ms)
+[----------] 3 tests from NeuralNetworkOutput (0 ms total)
+
+[----------] 2 tests from NeuralNetworkFile
+[ RUN      ] NeuralNetworkFile.SaveToFileTest
+[       OK ] NeuralNetworkFile.SaveToFileTest (0 ms)
+[ RUN      ] NeuralNetworkFile.UnevenSaveToFileTest
+[       OK ] NeuralNetworkFile.UnevenSaveToFileTest (4 ms)
+[----------] 2 tests from NeuralNetworkFile (5 ms total)
+
+[----------] 1 test from NeuralNetworkRandomize
+[ RUN      ] NeuralNetworkRandomize.RandomizeTest
+[       OK ] NeuralNetworkRandomize.RandomizeTest (0 ms)
+[----------] 1 test from NeuralNetworkRandomize (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 9 tests from 5 test suites ran. (5 ms total)
+[  PASSED  ] 9 tests.

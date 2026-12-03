@@ -1,0 +1,426 @@
+0
+20
+40
+60
+80
+100
+120
+140
+160
+180
+200
+220
+240
+260
+280
+300
+320
+340
+360
+380
+400
+420
+440
+460
+480
+500
+520
+540
+560
+580
+600
+620
+640
+660
+680
+700
+720
+740
+760
+780
+800
+820
+840
+860
+880
+900
+920
+940
+960
+980
+Board size 9 Getting Legal moves. For move count of :	126 Average nanoseconds:	686862.562500 total attempts: 406
+Board size 9 Getting Legal moves. For move count of :	125 Average nanoseconds:	695534.625000 total attempts: 412
+Board size 9 Getting Legal moves. For move count of :	124 Average nanoseconds:	696294.062500 total attempts: 417
+Board size 9 Getting Legal moves. For move count of :	123 Average nanoseconds:	684909.125000 total attempts: 425
+Board size 9 Getting Legal moves. For move count of :	122 Average nanoseconds:	685011.625000 total attempts: 431
+Board size 9 Getting Legal moves. For move count of :	121 Average nanoseconds:	676077.750000 total attempts: 438
+Board size 9 Getting Legal moves. For move count of :	120 Average nanoseconds:	678308.500000 total attempts: 452
+Board size 9 Getting Legal moves. For move count of :	119 Average nanoseconds:	669894.812500 total attempts: 467
+Board size 9 Getting Legal moves. For move count of :	118 Average nanoseconds:	655725.250000 total attempts: 479
+Board size 9 Getting Legal moves. For move count of :	117 Average nanoseconds:	660685.812500 total attempts: 491
+Board size 9 Getting Legal moves. For move count of :	116 Average nanoseconds:	653426.062500 total attempts: 504
+Board size 9 Getting Legal moves. For move count of :	115 Average nanoseconds:	656558.187500 total attempts: 514
+Board size 9 Getting Legal moves. For move count of :	114 Average nanoseconds:	623629.625000 total attempts: 528
+Board size 9 Getting Legal moves. For move count of :	113 Average nanoseconds:	620028.937500 total attempts: 539
+Board size 9 Getting Legal moves. For move count of :	112 Average nanoseconds:	596959.687500 total attempts: 550
+Board size 9 Getting Legal moves. For move count of :	111 Average nanoseconds:	614402.875000 total attempts: 561
+Board size 9 Getting Legal moves. For move count of :	110 Average nanoseconds:	584448.687500 total attempts: 575
+Board size 9 Getting Legal moves. For move count of :	109 Average nanoseconds:	600747.625000 total attempts: 589
+Board size 9 Getting Legal moves. For move count of :	108 Average nanoseconds:	566965.625000 total attempts: 598
+Board size 9 Getting Legal moves. For move count of :	107 Average nanoseconds:	576864.562500 total attempts: 606
+Board size 9 Getting Legal moves. For move count of :	106 Average nanoseconds:	559925.437500 total attempts: 616
+Board size 9 Getting Legal moves. For move count of :	105 Average nanoseconds:	549809.937500 total attempts: 627
+Board size 9 Getting Legal moves. For move count of :	104 Average nanoseconds:	535105.125000 total attempts: 638
+Board size 9 Getting Legal moves. For move count of :	103 Average nanoseconds:	534176.625000 total attempts: 646
+Board size 9 Getting Legal moves. For move count of :	102 Average nanoseconds:	524193.750000 total attempts: 659
+Board size 9 Getting Legal moves. For move count of :	101 Average nanoseconds:	524033.468750 total attempts: 670
+Board size 9 Getting Legal moves. For move count of :	100 Average nanoseconds:	505521.562500 total attempts: 681
+Board size 9 Getting Legal moves. For move count of :	99 Average nanoseconds:	512572.937500 total attempts: 690
+Board size 9 Getting Legal moves. For move count of :	98 Average nanoseconds:	499747.968750 total attempts: 703
+Board size 9 Getting Legal moves. For move count of :	97 Average nanoseconds:	493918.968750 total attempts: 717
+Board size 9 Getting Legal moves. For move count of :	96 Average nanoseconds:	474189.531250 total attempts: 730
+Board size 9 Getting Legal moves. For move count of :	95 Average nanoseconds:	471954.218750 total attempts: 745
+Board size 9 Getting Legal moves. For move count of :	94 Average nanoseconds:	453188.718750 total attempts: 761
+Board size 9 Getting Legal moves. For move count of :	93 Average nanoseconds:	447203.187500 total attempts: 771
+Board size 9 Getting Legal moves. For move count of :	92 Average nanoseconds:	445685.375000 total attempts: 779
+Board size 9 Getting Legal moves. For move count of :	91 Average nanoseconds:	434263.531250 total attempts: 786
+Board size 9 Getting Legal moves. For move count of :	90 Average nanoseconds:	428750.281250 total attempts: 795
+Board size 9 Getting Legal moves. For move count of :	89 Average nanoseconds:	424062.156250 total attempts: 801
+Board size 9 Getting Legal moves. For move count of :	88 Average nanoseconds:	412113.343750 total attempts: 805
+Board size 9 Getting Legal moves. For move count of :	87 Average nanoseconds:	403685.937500 total attempts: 813
+Board size 9 Getting Legal moves. For move count of :	86 Average nanoseconds:	391947.281250 total attempts: 815
+Board size 9 Getting Legal moves. For move count of :	85 Average nanoseconds:	393365.625000 total attempts: 824
+Board size 9 Getting Legal moves. For move count of :	84 Average nanoseconds:	373488.406250 total attempts: 838
+Board size 9 Getting Legal moves. For move count of :	83 Average nanoseconds:	371044.093750 total attempts: 844
+Board size 9 Getting Legal moves. For move count of :	82 Average nanoseconds:	362785.343750 total attempts: 853
+Board size 9 Getting Legal moves. For move count of :	81 Average nanoseconds:	364177.281250 total attempts: 865
+Board size 9 Getting Legal moves. For move count of :	80 Average nanoseconds:	359146.906250 total attempts: 874
+Board size 9 Getting Legal moves. For move count of :	79 Average nanoseconds:	360972.375000 total attempts: 879
+Board size 9 Getting Legal moves. For move count of :	78 Average nanoseconds:	358415.125000 total attempts: 892
+Board size 9 Getting Legal moves. For move count of :	77 Average nanoseconds:	356264.750000 total attempts: 899
+Board size 9 Getting Legal moves. For move count of :	76 Average nanoseconds:	356014.281250 total attempts: 910
+Board size 9 Getting Legal moves. For move count of :	75 Average nanoseconds:	351377.437500 total attempts: 917
+Board size 9 Getting Legal moves. For move count of :	74 Average nanoseconds:	355026.218750 total attempts: 920
+Board size 9 Getting Legal moves. For move count of :	73 Average nanoseconds:	363923.968750 total attempts: 922
+Board size 9 Getting Legal moves. For move count of :	72 Average nanoseconds:	364300.375000 total attempts: 929
+Board size 9 Getting Legal moves. For move count of :	71 Average nanoseconds:	365826.406250 total attempts: 932
+Board size 9 Getting Legal moves. For move count of :	70 Average nanoseconds:	364248.937500 total attempts: 933
+Board size 9 Getting Legal moves. For move count of :	69 Average nanoseconds:	373407.750000 total attempts: 941
+Board size 9 Getting Legal moves. For move count of :	68 Average nanoseconds:	372106.000000 total attempts: 948
+Board size 9 Getting Legal moves. For move count of :	67 Average nanoseconds:	377558.406250 total attempts: 951
+Board size 9 Getting Legal moves. For move count of :	66 Average nanoseconds:	378407.593750 total attempts: 955
+Board size 9 Getting Legal moves. For move count of :	65 Average nanoseconds:	381701.437500 total attempts: 960
+Board size 9 Getting Legal moves. For move count of :	64 Average nanoseconds:	387104.562500 total attempts: 963
+Board size 9 Getting Legal moves. For move count of :	63 Average nanoseconds:	393876.187500 total attempts: 964
+Board size 9 Getting Legal moves. For move count of :	62 Average nanoseconds:	392585.406250 total attempts: 966
+Board size 9 Getting Legal moves. For move count of :	61 Average nanoseconds:	397789.093750 total attempts: 967
+Board size 9 Getting Legal moves. For move count of :	60 Average nanoseconds:	409106.187500 total attempts: 971
+Board size 9 Getting Legal moves. For move count of :	59 Average nanoseconds:	409126.375000 total attempts: 971
+Board size 9 Getting Legal moves. For move count of :	28 Average nanoseconds:	449978.968750 total attempts: 992
+Board size 9 Getting Legal moves. For move count of :	27 Average nanoseconds:	442543.062500 total attempts: 993
+Board size 9 Getting Legal moves. For move count of :	26 Average nanoseconds:	438501.281250 total attempts: 994
+Board size 9 Getting Legal moves. For move count of :	25 Average nanoseconds:	443366.531250 total attempts: 994
+Board size 9 Getting Legal moves. For move count of :	24 Average nanoseconds:	434658.125000 total attempts: 995
+Board size 9 Getting Legal moves. For move count of :	23 Average nanoseconds:	435089.812500 total attempts: 996
+Board size 9 Getting Legal moves. For move count of :	22 Average nanoseconds:	429403.812500 total attempts: 997
+Board size 9 Getting Legal moves. For move count of :	21 Average nanoseconds:	423265.125000 total attempts: 997
+Board size 9 Getting Legal moves. For move count of :	20 Average nanoseconds:	425019.500000 total attempts: 998
+Board size 9 Getting Legal moves. For move count of :	19 Average nanoseconds:	451655.312500 total attempts: 999
+Board size 9 Getting Legal moves. For move count of :	18 Average nanoseconds:	447615.281250 total attempts: 999
+Board size 9 Getting Legal moves. For move count of :	17 Average nanoseconds:	446452.593750 total attempts: 999
+Board size 9 Getting Legal moves. For move count of :	16 Average nanoseconds:	434359.718750 total attempts: 999
+Board size 9 Getting Legal moves. For move count of :	15 Average nanoseconds:	417695.468750 total attempts: 999
+Board size 9 Getting Legal moves. For move count of :	14 Average nanoseconds:	404296.031250 total attempts: 999
+Board size 9 Getting Legal moves. For move count of :	13 Average nanoseconds:	397675.500000 total attempts: 999
+Board size 9 Getting Legal moves. For move count of :	0 Average nanoseconds:	281007.937500 total attempts: 1000
+Board size 9 Getting Legal moves. For move count of :	1 Average nanoseconds:	295298.093750 total attempts: 1000
+Board size 9 Getting Legal moves. For move count of :	2 Average nanoseconds:	302655.625000 total attempts: 1000
+Board size 9 Getting Legal moves. For move count of :	3 Average nanoseconds:	311702.468750 total attempts: 1000
+Board size 9 Getting Legal moves. For move count of :	4 Average nanoseconds:	325206.625000 total attempts: 1000
+Board size 9 Getting Legal moves. For move count of :	5 Average nanoseconds:	341025.375000 total attempts: 999
+Board size 9 Getting Legal moves. For move count of :	6 Average nanoseconds:	341734.375000 total attempts: 999
+Board size 9 Getting Legal moves. For move count of :	7 Average nanoseconds:	355816.125000 total attempts: 999
+Board size 9 Getting Legal moves. For move count of :	8 Average nanoseconds:	364215.843750 total attempts: 999
+Board size 9 Getting Legal moves. For move count of :	9 Average nanoseconds:	364072.281250 total attempts: 999
+Board size 9 Getting Legal moves. For move count of :	10 Average nanoseconds:	373181.781250 total attempts: 999
+Board size 9 Getting Legal moves. For move count of :	11 Average nanoseconds:	388879.468750 total attempts: 999
+Board size 9 Getting Legal moves. For move count of :	12 Average nanoseconds:	390466.843750 total attempts: 999
+Board size 9 Getting Legal moves. For move count of :	29 Average nanoseconds:	447586.531250 total attempts: 992
+Board size 9 Getting Legal moves. For move count of :	30 Average nanoseconds:	447707.406250 total attempts: 992
+Board size 9 Getting Legal moves. For move count of :	31 Average nanoseconds:	453717.906250 total attempts: 992
+Board size 9 Getting Legal moves. For move count of :	32 Average nanoseconds:	443704.875000 total attempts: 991
+Board size 9 Getting Legal moves. For move count of :	33 Average nanoseconds:	456172.625000 total attempts: 991
+Board size 9 Getting Legal moves. For move count of :	34 Average nanoseconds:	458234.125000 total attempts: 991
+Board size 9 Getting Legal moves. For move count of :	35 Average nanoseconds:	459155.281250 total attempts: 991
+Board size 9 Getting Legal moves. For move count of :	36 Average nanoseconds:	457221.468750 total attempts: 991
+Board size 9 Getting Legal moves. For move count of :	37 Average nanoseconds:	456629.187500 total attempts: 991
+Board size 9 Getting Legal moves. For move count of :	38 Average nanoseconds:	459099.812500 total attempts: 990
+Board size 9 Getting Legal moves. For move count of :	39 Average nanoseconds:	459165.531250 total attempts: 989
+Board size 9 Getting Legal moves. For move count of :	40 Average nanoseconds:	457114.343750 total attempts: 989
+Board size 9 Getting Legal moves. For move count of :	41 Average nanoseconds:	456409.406250 total attempts: 988
+Board size 9 Getting Legal moves. For move count of :	42 Average nanoseconds:	449453.937500 total attempts: 988
+Board size 9 Getting Legal moves. For move count of :	43 Average nanoseconds:	451986.312500 total attempts: 988
+Board size 9 Getting Legal moves. For move count of :	44 Average nanoseconds:	451114.468750 total attempts: 988
+Board size 9 Getting Legal moves. For move count of :	45 Average nanoseconds:	456514.625000 total attempts: 986
+Board size 9 Getting Legal moves. For move count of :	46 Average nanoseconds:	455996.812500 total attempts: 986
+Board size 9 Getting Legal moves. For move count of :	47 Average nanoseconds:	450136.812500 total attempts: 986
+Board size 9 Getting Legal moves. For move count of :	48 Average nanoseconds:	442187.500000 total attempts: 985
+Board size 9 Getting Legal moves. For move count of :	49 Average nanoseconds:	439222.906250 total attempts: 985
+Board size 9 Getting Legal moves. For move count of :	50 Average nanoseconds:	438028.781250 total attempts: 982
+Board size 9 Getting Legal moves. For move count of :	51 Average nanoseconds:	443546.000000 total attempts: 979
+Board size 9 Getting Legal moves. For move count of :	52 Average nanoseconds:	444674.750000 total attempts: 979
+Board size 9 Getting Legal moves. For move count of :	53 Average nanoseconds:	435576.968750 total attempts: 979
+Board size 9 Getting Legal moves. For move count of :	54 Average nanoseconds:	429061.187500 total attempts: 979
+Board size 9 Getting Legal moves. For move count of :	55 Average nanoseconds:	431321.718750 total attempts: 977
+Board size 9 Getting Legal moves. For move count of :	56 Average nanoseconds:	424353.125000 total attempts: 975
+Board size 9 Getting Legal moves. For move count of :	57 Average nanoseconds:	418983.875000 total attempts: 973
+Board size 9 Getting Legal moves. For move count of :	58 Average nanoseconds:	420272.250000 total attempts: 971
+Board size 9 Getting Legal moves. For move count of :	127 Average nanoseconds:	687406.937500 total attempts: 396
+Board size 9 Getting Legal moves. For move count of :	128 Average nanoseconds:	692385.250000 total attempts: 391
+Board size 9 Getting Legal moves. For move count of :	129 Average nanoseconds:	688444.562500 total attempts: 380
+Board size 9 Getting Legal moves. For move count of :	130 Average nanoseconds:	697528.625000 total attempts: 374
+Board size 9 Getting Legal moves. For move count of :	131 Average nanoseconds:	681808.500000 total attempts: 364
+Board size 9 Getting Legal moves. For move count of :	132 Average nanoseconds:	674006.000000 total attempts: 359
+Board size 9 Getting Legal moves. For move count of :	133 Average nanoseconds:	678974.750000 total attempts: 354
+Board size 9 Getting Legal moves. For move count of :	134 Average nanoseconds:	711334.812500 total attempts: 344
+Board size 9 Getting Legal moves. For move count of :	135 Average nanoseconds:	672823.000000 total attempts: 337
+Board size 9 Getting Legal moves. For move count of :	136 Average nanoseconds:	677054.875000 total attempts: 329
+Board size 9 Getting Legal moves. For move count of :	137 Average nanoseconds:	678287.500000 total attempts: 323
+Board size 9 Getting Legal moves. For move count of :	138 Average nanoseconds:	695674.500000 total attempts: 319
+Board size 9 Getting Legal moves. For move count of :	139 Average nanoseconds:	647985.187500 total attempts: 311
+Board size 9 Getting Legal moves. For move count of :	140 Average nanoseconds:	661382.812500 total attempts: 306
+Board size 9 Getting Legal moves. For move count of :	141 Average nanoseconds:	619560.500000 total attempts: 301
+Board size 9 Getting Legal moves. For move count of :	142 Average nanoseconds:	641601.812500 total attempts: 296
+Board size 9 Getting Legal moves. For move count of :	143 Average nanoseconds:	602219.250000 total attempts: 288
+Board size 9 Getting Legal moves. For move count of :	144 Average nanoseconds:	611514.250000 total attempts: 280
+Board size 9 Getting Legal moves. For move count of :	145 Average nanoseconds:	585927.062500 total attempts: 274
+Board size 9 Getting Legal moves. For move count of :	146 Average nanoseconds:	618701.375000 total attempts: 265
+Board size 9 Getting Legal moves. For move count of :	147 Average nanoseconds:	573634.625000 total attempts: 261
+Board size 9 Getting Legal moves. For move count of :	148 Average nanoseconds:	611571.125000 total attempts: 255
+Board size 9 Getting Legal moves. For move count of :	149 Average nanoseconds:	596788.250000 total attempts: 242
+Board size 9 Getting Legal moves. For move count of :	150 Average nanoseconds:	642114.187500 total attempts: 234
+Board size 9 Getting Legal moves. For move count of :	151 Average nanoseconds:	589464.375000 total attempts: 230
+Board size 9 Getting Legal moves. For move count of :	152 Average nanoseconds:	620198.687500 total attempts: 224
+Board size 9 Getting Legal moves. For move count of :	153 Average nanoseconds:	567767.500000 total attempts: 217
+Board size 9 Getting Legal moves. For move count of :	154 Average nanoseconds:	612812.937500 total attempts: 208
+Board size 9 Getting Legal moves. For move count of :	155 Average nanoseconds:	551690.437500 total attempts: 202
+Board size 9 Getting Legal moves. For move count of :	156 Average nanoseconds:	594470.812500 total attempts: 189
+Board size 9 Getting Legal moves. For move count of :	157 Average nanoseconds:	567483.750000 total attempts: 183
+Board size 9 Getting Legal moves. For move count of :	158 Average nanoseconds:	580626.312500 total attempts: 176
+Board size 9 Getting Legal moves. For move count of :	159 Average nanoseconds:	559424.375000 total attempts: 171
+Board size 9 Getting Legal moves. For move count of :	160 Average nanoseconds:	599313.250000 total attempts: 163
+Board size 9 Getting Legal moves. For move count of :	161 Average nanoseconds:	547586.500000 total attempts: 156
+Board size 9 Getting Legal moves. For move count of :	162 Average nanoseconds:	556650.750000 total attempts: 152
+Board size 9 Getting Legal moves. For move count of :	163 Average nanoseconds:	572948.687500 total attempts: 147
+Board size 9 Getting Legal moves. For move count of :	164 Average nanoseconds:	578654.500000 total attempts: 141
+Board size 9 Getting Legal moves. For move count of :	165 Average nanoseconds:	551765.500000 total attempts: 132
+Board size 9 Getting Legal moves. For move count of :	166 Average nanoseconds:	575571.750000 total attempts: 128
+Board size 9 Getting Legal moves. For move count of :	167 Average nanoseconds:	572060.875000 total attempts: 123
+Board size 9 Getting Legal moves. For move count of :	168 Average nanoseconds:	615293.250000 total attempts: 114
+Board size 9 Getting Legal moves. For move count of :	169 Average nanoseconds:	602486.000000 total attempts: 108
+Board size 9 Getting Legal moves. For move count of :	170 Average nanoseconds:	606534.875000 total attempts: 104
+Board size 9 Getting Legal moves. For move count of :	171 Average nanoseconds:	630869.250000 total attempts: 101
+Board size 9 Getting Legal moves. For move count of :	172 Average nanoseconds:	626638.000000 total attempts: 97
+Board size 9 Getting Legal moves. For move count of :	173 Average nanoseconds:	650532.062500 total attempts: 96
+Board size 9 Getting Legal moves. For move count of :	174 Average nanoseconds:	631460.375000 total attempts: 92
+Board size 9 Getting Legal moves. For move count of :	175 Average nanoseconds:	601251.562500 total attempts: 89
+Board size 9 Getting Legal moves. For move count of :	176 Average nanoseconds:	615390.375000 total attempts: 82
+Board size 9 Getting Legal moves. For move count of :	177 Average nanoseconds:	611732.312500 total attempts: 80
+Board size 9 Getting Legal moves. For move count of :	178 Average nanoseconds:	639827.187500 total attempts: 78
+Board size 9 Getting Legal moves. For move count of :	179 Average nanoseconds:	623992.000000 total attempts: 72
+Board size 9 Getting Legal moves. For move count of :	180 Average nanoseconds:	636465.937500 total attempts: 71
+Board size 9 Getting Legal moves. For move count of :	181 Average nanoseconds:	610581.937500 total attempts: 68
+Board size 9 Getting Legal moves. For move count of :	182 Average nanoseconds:	604614.187500 total attempts: 66
+Board size 9 Getting Legal moves. For move count of :	183 Average nanoseconds:	609153.750000 total attempts: 64
+Board size 9 Getting Legal moves. For move count of :	184 Average nanoseconds:	601053.937500 total attempts: 62
+Board size 9 Getting Legal moves. For move count of :	185 Average nanoseconds:	590569.125000 total attempts: 57
+Board size 9 Getting Legal moves. For move count of :	186 Average nanoseconds:	620870.500000 total attempts: 54
+Board size 9 Getting Legal moves. For move count of :	187 Average nanoseconds:	615729.125000 total attempts: 51
+Board size 9 Playing move. For move count of :	126 Average nanoseconds:	51648.035156 total attempts: 406
+Board size 9 Playing move. For move count of :	125 Average nanoseconds:	45605.683594 total attempts: 412
+Board size 9 Playing move. For move count of :	124 Average nanoseconds:	46065.257812 total attempts: 417
+Board size 9 Playing move. For move count of :	123 Average nanoseconds:	47262.410156 total attempts: 425
+Board size 9 Playing move. For move count of :	122 Average nanoseconds:	46841.308594 total attempts: 431
+Board size 9 Playing move. For move count of :	121 Average nanoseconds:	49267.433594 total attempts: 438
+Board size 9 Playing move. For move count of :	120 Average nanoseconds:	47610.261719 total attempts: 452
+Board size 9 Playing move. For move count of :	119 Average nanoseconds:	48418.042969 total attempts: 467
+Board size 9 Playing move. For move count of :	118 Average nanoseconds:	41808.093750 total attempts: 479
+Board size 9 Playing move. For move count of :	117 Average nanoseconds:	49424.765625 total attempts: 491
+Board size 9 Playing move. For move count of :	116 Average nanoseconds:	41680.253906 total attempts: 504
+Board size 9 Playing move. For move count of :	115 Average nanoseconds:	46542.777344 total attempts: 514
+Board size 9 Playing move. For move count of :	114 Average nanoseconds:	44584.082031 total attempts: 528
+Board size 9 Playing move. For move count of :	113 Average nanoseconds:	46021.054688 total attempts: 539
+Board size 9 Playing move. For move count of :	112 Average nanoseconds:	45452.187500 total attempts: 550
+Board size 9 Playing move. For move count of :	111 Average nanoseconds:	42582.144531 total attempts: 561
+Board size 9 Playing move. For move count of :	110 Average nanoseconds:	41514.003906 total attempts: 575
+Board size 9 Playing move. For move count of :	109 Average nanoseconds:	45609.242188 total attempts: 589
+Board size 9 Playing move. For move count of :	108 Average nanoseconds:	40865.785156 total attempts: 598
+Board size 9 Playing move. For move count of :	107 Average nanoseconds:	46822.429688 total attempts: 606
+Board size 9 Playing move. For move count of :	106 Average nanoseconds:	39973.078125 total attempts: 616
+Board size 9 Playing move. For move count of :	105 Average nanoseconds:	42845.554688 total attempts: 627
+Board size 9 Playing move. For move count of :	104 Average nanoseconds:	41847.347656 total attempts: 638
+Board size 9 Playing move. For move count of :	103 Average nanoseconds:	41782.066406 total attempts: 646
+Board size 9 Playing move. For move count of :	102 Average nanoseconds:	40810.699219 total attempts: 659
+Board size 9 Playing move. For move count of :	101 Average nanoseconds:	42751.664062 total attempts: 670
+Board size 9 Playing move. For move count of :	100 Average nanoseconds:	41293.710938 total attempts: 681
+Board size 9 Playing move. For move count of :	99 Average nanoseconds:	40233.351562 total attempts: 690
+Board size 9 Playing move. For move count of :	98 Average nanoseconds:	37786.015625 total attempts: 703
+Board size 9 Playing move. For move count of :	97 Average nanoseconds:	38588.023438 total attempts: 717
+Board size 9 Playing move. For move count of :	96 Average nanoseconds:	37653.054688 total attempts: 730
+Board size 9 Playing move. For move count of :	95 Average nanoseconds:	38640.921875 total attempts: 745
+Board size 9 Playing move. For move count of :	94 Average nanoseconds:	38372.550781 total attempts: 761
+Board size 9 Playing move. For move count of :	93 Average nanoseconds:	38877.117188 total attempts: 771
+Board size 9 Playing move. For move count of :	92 Average nanoseconds:	36946.757812 total attempts: 779
+Board size 9 Playing move. For move count of :	91 Average nanoseconds:	36155.878906 total attempts: 786
+Board size 9 Playing move. For move count of :	90 Average nanoseconds:	37287.820312 total attempts: 795
+Board size 9 Playing move. For move count of :	89 Average nanoseconds:	35067.613281 total attempts: 801
+Board size 9 Playing move. For move count of :	88 Average nanoseconds:	36396.207031 total attempts: 805
+Board size 9 Playing move. For move count of :	87 Average nanoseconds:	35695.703125 total attempts: 813
+Board size 9 Playing move. For move count of :	86 Average nanoseconds:	34313.515625 total attempts: 815
+Board size 9 Playing move. For move count of :	85 Average nanoseconds:	33416.156250 total attempts: 824
+Board size 9 Playing move. For move count of :	84 Average nanoseconds:	32924.941406 total attempts: 838
+Board size 9 Playing move. For move count of :	83 Average nanoseconds:	34842.414062 total attempts: 844
+Board size 9 Playing move. For move count of :	82 Average nanoseconds:	33758.625000 total attempts: 853
+Board size 9 Playing move. For move count of :	81 Average nanoseconds:	30972.138672 total attempts: 865
+Board size 9 Playing move. For move count of :	80 Average nanoseconds:	33158.933594 total attempts: 874
+Board size 9 Playing move. For move count of :	79 Average nanoseconds:	32074.935547 total attempts: 879
+Board size 9 Playing move. For move count of :	78 Average nanoseconds:	30978.767578 total attempts: 892
+Board size 9 Playing move. For move count of :	77 Average nanoseconds:	29323.669922 total attempts: 899
+Board size 9 Playing move. For move count of :	76 Average nanoseconds:	29625.955078 total attempts: 910
+Board size 9 Playing move. For move count of :	75 Average nanoseconds:	28420.224609 total attempts: 917
+Board size 9 Playing move. For move count of :	74 Average nanoseconds:	28604.248047 total attempts: 920
+Board size 9 Playing move. For move count of :	73 Average nanoseconds:	28719.505859 total attempts: 922
+Board size 9 Playing move. For move count of :	72 Average nanoseconds:	26811.460938 total attempts: 929
+Board size 9 Playing move. For move count of :	71 Average nanoseconds:	27557.894531 total attempts: 932
+Board size 9 Playing move. For move count of :	70 Average nanoseconds:	25378.003906 total attempts: 933
+Board size 9 Playing move. For move count of :	69 Average nanoseconds:	26561.386719 total attempts: 941
+Board size 9 Playing move. For move count of :	68 Average nanoseconds:	26002.080078 total attempts: 948
+Board size 9 Playing move. For move count of :	67 Average nanoseconds:	25430.292969 total attempts: 951
+Board size 9 Playing move. For move count of :	66 Average nanoseconds:	25011.564453 total attempts: 955
+Board size 9 Playing move. For move count of :	65 Average nanoseconds:	25329.310547 total attempts: 960
+Board size 9 Playing move. For move count of :	64 Average nanoseconds:	23805.757812 total attempts: 963
+Board size 9 Playing move. For move count of :	63 Average nanoseconds:	24035.771484 total attempts: 964
+Board size 9 Playing move. For move count of :	62 Average nanoseconds:	22994.511719 total attempts: 966
+Board size 9 Playing move. For move count of :	61 Average nanoseconds:	22580.347656 total attempts: 967
+Board size 9 Playing move. For move count of :	60 Average nanoseconds:	21843.378906 total attempts: 971
+Board size 9 Playing move. For move count of :	59 Average nanoseconds:	22698.343750 total attempts: 971
+Board size 9 Playing move. For move count of :	28 Average nanoseconds:	12377.417969 total attempts: 992
+Board size 9 Playing move. For move count of :	27 Average nanoseconds:	11961.665039 total attempts: 993
+Board size 9 Playing move. For move count of :	26 Average nanoseconds:	11456.048828 total attempts: 994
+Board size 9 Playing move. For move count of :	25 Average nanoseconds:	11040.654297 total attempts: 994
+Board size 9 Playing move. For move count of :	24 Average nanoseconds:	10627.186523 total attempts: 995
+Board size 9 Playing move. For move count of :	23 Average nanoseconds:	10300.891602 total attempts: 996
+Board size 9 Playing move. For move count of :	22 Average nanoseconds:	10440.100586 total attempts: 997
+Board size 9 Playing move. For move count of :	21 Average nanoseconds:	10011.171875 total attempts: 997
+Board size 9 Playing move. For move count of :	20 Average nanoseconds:	9859.982422 total attempts: 998
+Board size 9 Playing move. For move count of :	19 Average nanoseconds:	10963.797852 total attempts: 999
+Board size 9 Playing move. For move count of :	18 Average nanoseconds:	10947.729492 total attempts: 999
+Board size 9 Playing move. For move count of :	17 Average nanoseconds:	10237.582031 total attempts: 999
+Board size 9 Playing move. For move count of :	16 Average nanoseconds:	10265.964844 total attempts: 999
+Board size 9 Playing move. For move count of :	15 Average nanoseconds:	10079.175781 total attempts: 999
+Board size 9 Playing move. For move count of :	14 Average nanoseconds:	9299.839844 total attempts: 999
+Board size 9 Playing move. For move count of :	13 Average nanoseconds:	9071.935547 total attempts: 999
+Board size 9 Playing move. For move count of :	0 Average nanoseconds:	5985.624023 total attempts: 1000
+Board size 9 Playing move. For move count of :	1 Average nanoseconds:	6536.183105 total attempts: 1000
+Board size 9 Playing move. For move count of :	2 Average nanoseconds:	6599.894043 total attempts: 1000
+Board size 9 Playing move. For move count of :	3 Average nanoseconds:	6607.011230 total attempts: 1000
+Board size 9 Playing move. For move count of :	4 Average nanoseconds:	7167.397949 total attempts: 1000
+Board size 9 Playing move. For move count of :	5 Average nanoseconds:	7343.279297 total attempts: 999
+Board size 9 Playing move. For move count of :	6 Average nanoseconds:	7374.206055 total attempts: 999
+Board size 9 Playing move. For move count of :	7 Average nanoseconds:	7993.681641 total attempts: 999
+Board size 9 Playing move. For move count of :	8 Average nanoseconds:	8166.321289 total attempts: 999
+Board size 9 Playing move. For move count of :	9 Average nanoseconds:	8293.543945 total attempts: 999
+Board size 9 Playing move. For move count of :	10 Average nanoseconds:	8489.828125 total attempts: 999
+Board size 9 Playing move. For move count of :	11 Average nanoseconds:	8440.458984 total attempts: 999
+Board size 9 Playing move. For move count of :	12 Average nanoseconds:	9810.945312 total attempts: 999
+Board size 9 Playing move. For move count of :	29 Average nanoseconds:	12321.221680 total attempts: 992
+Board size 9 Playing move. For move count of :	30 Average nanoseconds:	12548.824219 total attempts: 992
+Board size 9 Playing move. For move count of :	31 Average nanoseconds:	12332.918945 total attempts: 992
+Board size 9 Playing move. For move count of :	32 Average nanoseconds:	12370.070312 total attempts: 991
+Board size 9 Playing move. For move count of :	33 Average nanoseconds:	13063.526367 total attempts: 991
+Board size 9 Playing move. For move count of :	34 Average nanoseconds:	13408.662109 total attempts: 991
+Board size 9 Playing move. For move count of :	35 Average nanoseconds:	13118.547852 total attempts: 991
+Board size 9 Playing move. For move count of :	36 Average nanoseconds:	13506.715820 total attempts: 991
+Board size 9 Playing move. For move count of :	37 Average nanoseconds:	13813.221680 total attempts: 991
+Board size 9 Playing move. For move count of :	38 Average nanoseconds:	14080.828125 total attempts: 990
+Board size 9 Playing move. For move count of :	39 Average nanoseconds:	14479.109375 total attempts: 989
+Board size 9 Playing move. For move count of :	40 Average nanoseconds:	14684.721680 total attempts: 989
+Board size 9 Playing move. For move count of :	41 Average nanoseconds:	14762.926758 total attempts: 988
+Board size 9 Playing move. For move count of :	42 Average nanoseconds:	15883.851562 total attempts: 988
+Board size 9 Playing move. For move count of :	43 Average nanoseconds:	15816.610352 total attempts: 988
+Board size 9 Playing move. For move count of :	44 Average nanoseconds:	15263.447266 total attempts: 988
+Board size 9 Playing move. For move count of :	45 Average nanoseconds:	16504.619141 total attempts: 986
+Board size 9 Playing move. For move count of :	46 Average nanoseconds:	16054.872070 total attempts: 986
+Board size 9 Playing move. For move count of :	47 Average nanoseconds:	17049.769531 total attempts: 986
+Board size 9 Playing move. For move count of :	48 Average nanoseconds:	17681.601562 total attempts: 985
+Board size 9 Playing move. For move count of :	49 Average nanoseconds:	17489.781250 total attempts: 985
+Board size 9 Playing move. For move count of :	50 Average nanoseconds:	18205.001953 total attempts: 982
+Board size 9 Playing move. For move count of :	51 Average nanoseconds:	18204.064453 total attempts: 979
+Board size 9 Playing move. For move count of :	52 Average nanoseconds:	18315.480469 total attempts: 979
+Board size 9 Playing move. For move count of :	53 Average nanoseconds:	19157.740234 total attempts: 979
+Board size 9 Playing move. For move count of :	54 Average nanoseconds:	19308.675781 total attempts: 979
+Board size 9 Playing move. For move count of :	55 Average nanoseconds:	19302.353516 total attempts: 977
+Board size 9 Playing move. For move count of :	56 Average nanoseconds:	19692.335938 total attempts: 975
+Board size 9 Playing move. For move count of :	57 Average nanoseconds:	21222.021484 total attempts: 973
+Board size 9 Playing move. For move count of :	58 Average nanoseconds:	21365.333984 total attempts: 971
+Board size 9 Playing move. For move count of :	127 Average nanoseconds:	47734.695312 total attempts: 396
+Board size 9 Playing move. For move count of :	128 Average nanoseconds:	54241.894531 total attempts: 391
+Board size 9 Playing move. For move count of :	129 Average nanoseconds:	54313.984375 total attempts: 380
+Board size 9 Playing move. For move count of :	130 Average nanoseconds:	55576.449219 total attempts: 374
+Board size 9 Playing move. For move count of :	131 Average nanoseconds:	53134.179688 total attempts: 364
+Board size 9 Playing move. For move count of :	132 Average nanoseconds:	55077.882812 total attempts: 359
+Board size 9 Playing move. For move count of :	133 Average nanoseconds:	48793.074219 total attempts: 354
+Board size 9 Playing move. For move count of :	134 Average nanoseconds:	54829.500000 total attempts: 344
+Board size 9 Playing move. For move count of :	135 Average nanoseconds:	56193.757812 total attempts: 337
+Board size 9 Playing move. For move count of :	136 Average nanoseconds:	52163.609375 total attempts: 329
+Board size 9 Playing move. For move count of :	137 Average nanoseconds:	53337.531250 total attempts: 323
+Board size 9 Playing move. For move count of :	138 Average nanoseconds:	61536.484375 total attempts: 319
+Board size 9 Playing move. For move count of :	139 Average nanoseconds:	54455.792969 total attempts: 311
+Board size 9 Playing move. For move count of :	140 Average nanoseconds:	52673.019531 total attempts: 306
+Board size 9 Playing move. For move count of :	141 Average nanoseconds:	54420.378906 total attempts: 301
+Board size 9 Playing move. For move count of :	142 Average nanoseconds:	54234.312500 total attempts: 296
+Board size 9 Playing move. For move count of :	143 Average nanoseconds:	52614.140625 total attempts: 288
+Board size 9 Playing move. For move count of :	144 Average nanoseconds:	47943.250000 total attempts: 280
+Board size 9 Playing move. For move count of :	145 Average nanoseconds:	50098.027344 total attempts: 274
+Board size 9 Playing move. For move count of :	146 Average nanoseconds:	56141.355469 total attempts: 265
+Board size 9 Playing move. For move count of :	147 Average nanoseconds:	51655.398438 total attempts: 261
+Board size 9 Playing move. For move count of :	148 Average nanoseconds:	49060.773438 total attempts: 255
+Board size 9 Playing move. For move count of :	149 Average nanoseconds:	55883.570312 total attempts: 242
+Board size 9 Playing move. For move count of :	150 Average nanoseconds:	56124.253906 total attempts: 234
+Board size 9 Playing move. For move count of :	151 Average nanoseconds:	47805.929688 total attempts: 230
+Board size 9 Playing move. For move count of :	152 Average nanoseconds:	53874.117188 total attempts: 224
+Board size 9 Playing move. For move count of :	153 Average nanoseconds:	53715.800781 total attempts: 217
+Board size 9 Playing move. For move count of :	154 Average nanoseconds:	49184.109375 total attempts: 208
+Board size 9 Playing move. For move count of :	155 Average nanoseconds:	58627.562500 total attempts: 202
+Board size 9 Playing move. For move count of :	156 Average nanoseconds:	54278.316406 total attempts: 189
+Board size 9 Playing move. For move count of :	157 Average nanoseconds:	54253.605469 total attempts: 183
+Board size 9 Playing move. For move count of :	158 Average nanoseconds:	56322.984375 total attempts: 176
+Board size 9 Playing move. For move count of :	159 Average nanoseconds:	54540.386719 total attempts: 171
+Board size 9 Playing move. For move count of :	160 Average nanoseconds:	48583.839844 total attempts: 163
+Board size 9 Playing move. For move count of :	161 Average nanoseconds:	58242.988281 total attempts: 156
+Board size 9 Playing move. For move count of :	162 Average nanoseconds:	56933.683594 total attempts: 152
+Board size 9 Playing move. For move count of :	163 Average nanoseconds:	48203.667969 total attempts: 147
+Board size 9 Playing move. For move count of :	164 Average nanoseconds:	48415.902344 total attempts: 141
+Board size 9 Playing move. For move count of :	165 Average nanoseconds:	58123.796875 total attempts: 132
+Board size 9 Playing move. For move count of :	166 Average nanoseconds:	46379.554688 total attempts: 128
+Board size 9 Playing move. For move count of :	167 Average nanoseconds:	48173.968750 total attempts: 123
+Board size 9 Playing move. For move count of :	168 Average nanoseconds:	50473.203125 total attempts: 114
+Board size 9 Playing move. For move count of :	169 Average nanoseconds:	55329.992188 total attempts: 108
+Board size 9 Playing move. For move count of :	170 Average nanoseconds:	56605.730469 total attempts: 104
+Board size 9 Playing move. For move count of :	171 Average nanoseconds:	54159.179688 total attempts: 101
+Board size 9 Playing move. For move count of :	172 Average nanoseconds:	57706.144531 total attempts: 97
+Board size 9 Playing move. For move count of :	173 Average nanoseconds:	57092.238281 total attempts: 96
+Board size 9 Playing move. For move count of :	174 Average nanoseconds:	45518.042969 total attempts: 92
+Board size 9 Playing move. For move count of :	175 Average nanoseconds:	65140.863281 total attempts: 89
+Board size 9 Playing move. For move count of :	176 Average nanoseconds:	46608.230469 total attempts: 82
+Board size 9 Playing move. For move count of :	177 Average nanoseconds:	46992.914062 total attempts: 80
+Board size 9 Playing move. For move count of :	178 Average nanoseconds:	59356.078125 total attempts: 78
+Board size 9 Playing move. For move count of :	179 Average nanoseconds:	51116.972656 total attempts: 72
+Board size 9 Playing move. For move count of :	180 Average nanoseconds:	63776.070312 total attempts: 71
+Board size 9 Playing move. For move count of :	181 Average nanoseconds:	41975.281250 total attempts: 68
+Board size 9 Playing move. For move count of :	182 Average nanoseconds:	60921.121094 total attempts: 66
+Board size 9 Playing move. For move count of :	183 Average nanoseconds:	43730.781250 total attempts: 64
+Board size 9 Playing move. For move count of :	184 Average nanoseconds:	55236.546875 total attempts: 62
+Board size 9 Playing move. For move count of :	185 Average nanoseconds:	64222.085938 total attempts: 57
+Board size 9 Playing move. For move count of :	186 Average nanoseconds:	39009.242188 total attempts: 54
+Board size 9 Playing move. For move count of :	187 Average nanoseconds:	48919.824219 total attempts: 51

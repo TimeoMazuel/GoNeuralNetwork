@@ -1,0 +1,21 @@
+How many layers? 
+>5
+What is the size of layer 1? 
+>28
+What is the size of layer 2? 
+>40
+What is the size of layer 3? 
+>60
+What is the size of layer 4? 
+>40
+What is the size of layer 5? 
+>26
+How many attempts to average? 
+>5000
+
+All are in nanoseconds.
+Average time to get output with sigmoid and soft max:		0.000054 Raw:	53831.707031
+Average time to get output with sigmoid:			0.000050 Raw:	49502.492188
+Average time to get output with softmax:			0.000051 Raw:	51435.273438
+Average time to get output with neither sigmoid nor softmax:	0.000046 Raw:	46235.812500
+Average time to get randomized network:				0.000767 Raw:	767200.500000

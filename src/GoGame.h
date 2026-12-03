@@ -24,37 +24,58 @@ private:
     std::string encodeBoard() const;
 
 public:
-    /**
-     * @param size Number of intersections along one side of the board.
-     * @param komiPoints Bonus added to White's score.
-     * @brief Creates an empty square board with Black to play.
-     */
-    explicit GoGame(int size, double komiPoints = 2.5);
+    bool passEndsGame() const {return consecutivePasses == 1;}
 
-    void reset() override;
-    int getBoardSize() const override;
-    /**
-     * @brief Returns the current player to play.
-     * @return Stone::BLACK or Stone::WHITE.
-     */
-    Stone getCurrentPlayer() const override;
-    /**
-     * @brief Returns the stone at the specified position.
-     * @param row Row index (0-based).
-     * @param col Column index (0-based).
-     * @return Stone::BLACK, Stone::WHITE, or Stone::EMPTY.
-     */
-    Stone getStone(int row, int col) const override;
-    /**
-     * @brief Checks if a move is legal.
-     * @param move The move to check.
-     * @return True if the move is legal, false otherwise.
-     */
-    bool isLegalMove(const Move& move) const override;
-    /**
-     * @brief Returns a list of all legal moves for the current player.
-     * @return Vector of legal moves.
-     */
+    explicit GoGame(int size, double komiPoints = 2.5)
+        : boardSize(size), komi(komiPoints), currentPlayer(Stone::BLACK) {
+        reset();
+    }
+
+    int getBoardSize() const override {
+        return boardSize;
+    }
+
+    Stone getCurrentPlayer() const override {
+        return currentPlayer;
+    }
+
+    Stone getStone(int row, int col) const override {
+        if (row < 0 || row >= boardSize || col < 0 || col >= boardSize) {
+            throw std::out_of_range("Position is outside the board");
+        }
+
+        return board[row * boardSize + col];
+    }
+
+    void reset() override {
+        board.assign(boardSize * boardSize, Stone::EMPTY);
+        currentPlayer = Stone::BLACK;
+        consecutivePasses = 0;
+        boardHistory.clear();
+        boardHistory.insert(encodeBoard());
+    }
+
+    bool isGameOver() const override {
+        return consecutivePasses >= 2;
+    }
+
+    std::vector<int> getBoardState() const override {
+        std::vector<int> state;
+        state.reserve(board.size());
+
+        for (Stone stone : board) {
+            if (stone == Stone::BLACK) {
+                state.push_back(1);
+            } else if (stone == Stone::WHITE) {
+                state.push_back(2);
+            } else {
+                state.push_back(0);
+            }
+        }
+
+        return state;
+    }
+
     std::vector<Move> getLegalMoves() const override;
     /**
      * @brief Plays a move for the current player.

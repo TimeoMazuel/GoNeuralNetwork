@@ -17,7 +17,9 @@ struct Move {
 
 class GoGameInterface {
 public:
-    
+    /**
+     * @brief resets the board
+     */
     virtual void reset() = 0;
 
     virtual int getBoardSize() const = 0;
@@ -37,7 +39,7 @@ public:
     virtual double getScore(Stone player) const = 0;
 
     virtual std::vector<int> getBoardState() const = 0;
-    
+
     virtual ~GoGameInterface() = default;
 
     };

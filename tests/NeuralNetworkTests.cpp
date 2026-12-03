@@ -172,7 +172,7 @@ TEST(Factory, CreateRandomNetworkTest) {
 
     NeuralNetwork network = factory.makeRandomNetwork(sizes);
 
-    network.saveNetworkToFile("../../../test.csv");
+    network.saveNetworkToFile("./test.csv");
 
     for (int i = 1; i < sizes.size(); i++) {
         EXPECT_EQ(sizes[i], network.getNodeDataAtLayer(i).biases.size());
